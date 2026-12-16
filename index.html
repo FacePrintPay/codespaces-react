@@ -1,398 +1,80 @@
-<!DOCTYPE html><html><head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PaTHos Virtual Platform Documentation</title>
-    <!-- Tailwind CSS with production optimization -->
-    <script src="https://cdn.tailwindcss.com?plugins=typography"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        sans: ['Inter', 'sans-serif'],
-                    },
-                }
-            }
-        }
-    </script>
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%2316a34a'%3E%3Cpath d='M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5'/%3E%3C/svg%3E"/>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-</head><body class="bg-gray-50">
-<main class="max-w-4xl mx-auto p-6">
-<div class="flex justify-between items-center border-b border-white/15 pb-4 mb-6">
-<h1 class="text-2xl font-bold">codespaces-react</h1>
-<button onclick="m.style.display='flex';q.focus()" class="px-3 py-1.5 rounded bg-white/10 border border-white/20 text-xs">AI Prompt</button>
-</div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">jsconfig.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;compilerOptions&quot;: {
-    &quot;moduleResolution&quot;: &quot;node&quot;
-  }
-}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>codespaces-react | Constellation-25 &amp; AiMetaverse</title>
+  
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8"/>
+    <meta http-equiv="refresh" content="0; url=https://docs.github.com/pages" />
+    <link rel="icon" type="image/x-icon" href="https://github.io/favicon.ico" />
+    <link type="text/css" href="https://github.io/css/pages.css" media="all" rel="stylesheet">
 
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=jsconfig.json
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">package-lock.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;name&quot;: &quot;codespaces-react&quot;,
-  &quot;version&quot;: &quot;0.1.0&quot;,
-  &quot;lockfileVersion&quot;: 2,
-  &quot;requires&quot;: true,
-  &quot;packages&quot;: {
-    &quot;&quot;: {
-      &quot;name&quot;: &quot;codespaces-react&quot;,
-      &quot;version&quot;: &quot;0.1.0&quot;,
-      &quot;dependencies&quot;: {
-        &quot;@testing-library/jest-dom&quot;: &quot;^5.16.5&quot;,
-        &quot;@testing-library/react&quot;: &quot;^13.4.0&quot;,
-        &quot;@testing-library/user-event&quot;: &quot;^14.4.3&quot;,
-        &quot;react&quot;: &quot;^18.2.0&quot;,
-        &quot;react-dom&quot;: &quot;^18.2.0&quot;,
-        &quot;web-vitals&quot;: &quot;^3.1.0&quot;
-      },
-      &quot;devDependencies&quot;: {
-        &quot;@vitejs/plugin-react&quot;: &quot;^4.1.1&quot;,
-        &quot;jsdom&quot;: &quot;^22.1.0&quot;,
-        &quot;vite&quot;: &quot;^4.5.1&quot;,
-        &quot;vitest&quot;: &quot;^0.34.6&quot;
-      }
-    },
-    &quot;node_modules/@adobe/css-tools&quot;: {
-      &quot;version&quot;: &quot;4.3.2&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/@adobe/css-tools/-/css-tools-4.3.2.tgz&quot;,
-      &quot;integrity&quot;: &quot;sha512-DA5a1C0gD/pLOvhv33YMrbf2FK3oUzwNl9oOJqE4XVjuEtt6XIakRcsd7eLiOSPkp1kTRQGICTA8cKra/vFbjw==&quot;
-    },
-    &quot;node_modules/@ampproject/remapping&quot;: {
-      &quot;version&quot;: &quot;2.2.0&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/@ampproject/remapping/-/remapping-2.2.0.tgz&quot;,
-      &quot;integrity&quot;: &quot;sha512-qRmjj8nj9qmLTQXXmaR1cck3UXSRMPrbsLJAasZpF+t3riI71BXed5ebIOYwQntykeZuhjsdweEc9BxH5Jc26w==&quot;,
-      &quot;dev&quot;: true,
-      &quot;dependencies&quot;: {
-        &quot;@jridgewell/gen-mapping&quot;: &quot;^0.1.0&quot;,
-        &quot;@jridgewell/trace-mapping&quot;: &quot;^0.3.9&quot;
-      },
-      &quot;engines&quot;: {
-        &quot;node&quot;: &quot;&gt;=6.0.0&quot;
-      }
-    },
-    &quot;node_modules/@babel/code-frame&quot;: {
-      &quot;version&quot;: &quot;7.22.13&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.22.13.tgz&quot;,
-      &quot;integrity&quot;: &quot;sha512-XktuhWlJ5g+3TJXc5upd9Ks1HutSArik6jf2eAjYFyIOf4ej3RN+184cZbzDvbPnuTJIUhPKKJE3cIsYTiAT3w==&quot;,
-      &quot;dependencies&quot;: {
-        &quot;@babel/highlight&quot;: &quot;^7.22.13&quot;,
-        &quot;chalk&quot;: &quot;^2.4.2&quot;
-      },
-      &quot;engines&quot;: {
-        &quot;node&quot;: &quot;&gt;=6.9.0&quot;
-      }
-    },
-    &quot;node_modules/@babel/code-frame/node_modules/ansi-styles&quot;: {
-      &quot;version&quot;: &quot;3.2.1&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/ansi-styles/-/ansi-styles-3.2.1.tgz&quot;,
-      &quot;integrity&quot;: &quot;sha512-VT0ZI6kZRdTh8YyJw3SMbYm/u+NqfsAxEpWO0Pf9sq8/e94WxxOpPKx9FR1FlyCtOVDNOQ+8ntlqFxiRc+r5qA==&quot;,
-      &quot;dependencies&quot;: {
-        &quot;color-convert&quot;: &quot;^1.9.0&quot;
-      },
-      &quot;engines&quot;: {
-        &quot;node&quot;: &quot;&gt;=4&quot;
-      }
-    },
-    &quot;node_modules/@babel/code-frame/node_modules/chalk&quot;: {
-      &quot;version&quot;: &quot;2.4.2&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/chalk/-/chalk-2.4.2.tgz&quot;,
-      &quot;integrity&quot;: &quot;sha512-Mti+f9lpJNcwF4tWV8/OrTTtF1gZi+f8FqlyAdouralcFWFQWF2+NgCHShjkCb+IFBLq9buZwE1xckQU4peSuQ==&quot;,
-      &quot;dependencies&quot;: {
-        &quot;ansi-styles&quot;: &quot;^3.2.1&quot;,
-        &quot;escape-string-regexp&quot;: &quot;^1.0.5&quot;,
-        &quot;supports-color&quot;: &quot;^5.3.0&quot;
-      },
-      &quot;engines&quot;: {
-        &quot;node&quot;: &quot;&gt;=4&quot;
-      }
-    },
-    &quot;node_modules/@babel/code-frame/node_modules/color-convert&quot;: {
-      &quot;version&quot;: &quot;1.9.3&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/color-convert/-/color-convert-1.9.3.tgz&quot;,
-      &quot;integrity&quot;: &quot;sha512-QfAUtd+vFdAtFQcC8CCyYt1fYWxSqAiK2cSD6zDB8N3cpsEBAvRxp9zOGg6G/SHHJYAT88/az/IuDGALsNVbGg==&quot;,
-      &quot;dependencies&quot;: {
-        &quot;color-name&quot;: &quot;1.1.3&quot;
-      }
-    },
-    &quot;node_modules/@babel/code-frame/node_modules/color-name&quot;: {
-      &quot;version&quot;: &quot;1.1.3&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/color-name/-/color-name-1.1.3.tgz&quot;,
-      &quot;integrity&quot;: &quot;sha512-72fSenhMw2HZMTVHeCA9KCmpEIbzWiQsjN+BHcBbS9vr1mtt+vJjPdksIBNUmKAW8TFUDPJK5SUU3QhE9NEXDw==&quot;
-    },
-    &quot;node_modules/@babel/code-frame/node_modules/escape-string-regexp&quot;: {
-      &quot;version&quot;: &quot;1.0.5&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-1.0.5.tgz&quot;,
-      &quot;integrity&quot;: &quot;sha512-vbRorB5FUQWvla16U8R/qgaFIya2qGzwDrNmCZuYKrbdSUMG6I1ZCGQRefkRVhuOkIGVne7BQ35DSfo1qvJqFg==&quot;,
-      &quot;engines&quot;: {
-        &quot;node&quot;: &quot;&gt;=0.8.0&quot;
-      }
-    },
-    &quot;node_modules/@babel/code-frame/node_modules/has-flag&quot;: {
-      &quot;version&quot;: &quot;3.0.0&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/has-flag/-/has-flag-3.0.0.tgz&quot;,
-      &quot;integrity&quot;: &quot;sha512-sKJf1+ceQBr4SMkvQnBDNDtf4TXpVhVGateu0t918bl30FnbE2m4vNLX+VWe/dpjlb+HugGYzW7uQXH98HPEYw==&quot;,
-      &quot;engines&quot;: {
-        &quot;node&quot;: &quot;&gt;=4&quot;
-      }
-    },
-    &quot;node_modules/@babel/code-frame/node_modules/supports-color&quot;: {
-      &quot;version&quot;: &quot;5.5.0&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/supports-color/-/supports-color-5.5.0.tgz&quot;,
-      &quot;integrity&quot;: &quot;sha512-QjVjwdXIt408MIiAqCX4oUKsgU2EqAGzs2Ppkm4aQYbjm+ZEWEcW4SfFNTr4uMNZma0ey4f5lgLrkB0aX0QMow==&quot;,
-      &quot;dependencies&quot;: {
-        &quot;has-flag&quot;: &quot;^3.0.0&quot;
-      },
-      &quot;engines&quot;: {
-        &quot;node&quot;: &quot;&gt;=4&quot;
-      }
-    },
-    &quot;node_modules/@babel/compat-data&quot;: {
-      &quot;version&quot;: &quot;7.22.9&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.22.9.tgz&quot;,
-      &quot;integrity&quot;: &quot;sha512-5UamI7xkUcJ3i9qVDS+KFDEK8/7oJ55/sJMB1Ge7IEapr7KfdfV/HErR+koZwOfd+SgtFKOKRhRakdg++DcJpQ==&quot;,
-      &quot;dev&quot;: true,
-      &quot;engines&quot;: {
-        &quot;node&quot;: &quot;&gt;=6.9.0&quot;
-      }
-    },
-    &quot;node_modules/@babel/core&quot;: {
-      &quot;version&quot;: &quot;7.23.2&quot;,
-      &quot;resolved&quot;: &quot;https://registry.npmjs.org/@babel/core/-/core-7.23.2.tgz&quot;</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">package.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;name&quot;: &quot;codespaces-react&quot;,
-  &quot;version&quot;: &quot;0.1.0&quot;,
-  &quot;private&quot;: true,
-  &quot;dependencies&quot;: {
-    &quot;@testing-library/jest-dom&quot;: &quot;^5.16.5&quot;,
-    &quot;@testing-library/react&quot;: &quot;^13.4.0&quot;,
-    &quot;@testing-library/user-event&quot;: &quot;^14.4.3&quot;,
-    &quot;react&quot;: &quot;^18.2.0&quot;,
-    &quot;react-dom&quot;: &quot;^18.2.0&quot;,
-    &quot;web-vitals&quot;: &quot;^3.1.0&quot;
-  },
-  &quot;overrides&quot;: {
-    &quot;@svgr/webpack&quot;: &quot;^8.0.1&quot;,
-    &quot;@adobe/css-tools&quot;: &quot;^4.3.1&quot;,
-    &quot;postcss&quot;: &quot;^8.4.31&quot;
-  },
-  &quot;scripts&quot;: {
-    &quot;start&quot;: &quot;BROWSER=none WDS_SOCKET_PORT=0 vite --port 3000&quot;,
-    &quot;build&quot;: &quot;vite build&quot;,
-    &quot;preview&quot;: &quot;vite preview&quot;,
-    &quot;test&quot;: &quot;vitest&quot;
-  },
-  &quot;eslintConfig&quot;: {
-    &quot;extends&quot;: [
-      &quot;react-app&quot;,
-      &quot;react-app/jest&quot;
-    ]
-  },
-  &quot;browserslist&quot;: {
-    &quot;production&quot;: [
-      &quot;&gt;0.2%&quot;,
-      &quot;not dead&quot;,
-      &quot;not op_mini all&quot;
-    ],
-    &quot;development&quot;: [
-      &quot;last 1 chrome version&quot;,
-      &quot;last 1 firefox version&quot;,
-      &quot;last 1 safari version&quot;
-    ]
-  },
-  &quot;devDependencies&quot;: {
-    &quot;@vitejs/plugin-react&quot;: &quot;^4.1.1&quot;,
-    &quot;jsdom&quot;: &quot;^22.1.0&quot;,
-    &quot;vite&quot;: &quot;^4.5.1&quot;,
-    &quot;vitest&quot;: &quot;^0.34.6&quot;
-  }
-}
+    <!-- Begin Jekyll SEO tag v2.8.0 -->
 
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=package.json
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">vercel.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;version&quot;: 2,
-  &quot;buildCommand&quot;: &quot;&quot;,
-  &quot;outputDirectory&quot;: &quot;.&quot;,
-  &quot;cleanUrls&quot;: true,
-  &quot;trailingSlash&quot;: false
-}
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">vite.config.js</div><pre class="text-xs whitespace-pre-wrap opacity-80">import { defineConfig } from &quot;vite&quot;;
-import react from &quot;@vitejs/plugin-react&quot;;
+<meta name="generator" content="Jekyll v3.10.0" />
+<meta property="og:title" content="GitHub Pages" />
+<meta property="og:locale" content="en_US" />
+<meta name="description" content="Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live." />
+<meta property="og:description" content="Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live." />
+<link rel="canonical" href="https://pages.github.com/" />
+<meta property="og:url" content="https://pages.github.com/" />
+<meta property="og:site_name" content="GitHub Pages" />
+<meta property="og:type" content="website" />
+<meta name="twitter:card" content="summary" />
+<meta property="twitter:title" content="GitHub Pages" />
+<meta name="twitter:site" content="@github" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebSite","description":"Websites for you and your projects, hosted directly from your GitHub repository. Just edit, push, and your changes are live.","headline":"GitHub Pages","name":"GitHub Pages","url":"https://pages.github.com/"}</script>
+<!-- End Jekyll SEO tag -->
 
-// https://vitejs.dev/config/
-export default defineConfig({
-  plugins: [react()],
-  test: {
-    globals: true,
-    environment: &#x27;jsdom&#x27;,
-  },
-})
+  
+  
+  <style>
+    .c25-topbar { position:sticky; top:0; z-index:999; display:flex; flex-wrap:wrap; gap:10px; align-items:center; justify-content:space-between; padding:12px 20px; background:rgba(7,10,20,0.9); backdrop-filter:blur(12px); border-bottom:1px solid rgba(148,163,184,0.18); }
+    .c25-topbar a { color:#e2e8f0; text-decoration:none; font-size:0.85rem; font-weight:600; padding:6px 12px; border-radius:8px; border:1px solid rgba(148,163,184,0.22); }
+    .c25-topbar a.btn-obs { background:#7c3aed; border-color:#7c3aed; color:#fff; }
+    .c25-topbar a.btn-grp { background:#0d9488; border-color:#0d9488; color:#fff; }
+    .c25-wrap { max-width:1080px; margin:0 auto; padding:2.2rem 1.25rem; }
+    .c25-box { background:rgba(15,23,42,0.82); border:1px solid rgba(148,163,184,0.18); border-radius:16px; padding:1.6rem; margin-bottom:1.25rem; }
+    .c25-badge { display:inline-block; padding:4px 12px; border-radius:999px; border:1px solid #38bdf8; color:#38bdf8; font-size:0.78rem; font-weight:600; margin-bottom:0.75rem; }
+    .c25-cols { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:1.1rem; }
+  </style>
+</head>
+<body>
+  <header class="c25-topbar">
+    <div><strong>CONSTELLATION-25</strong> <span style="color:#38bdf8;">// codespaces-react</span></div>
+    <nav style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="https://github.io" target="_blank">AiMetaverse Live</a>
+      <a class="btn-obs" href="https://github.iocodespaces-react&repo=FacePrintPay/codespaces-react" target="_blank">Obsidian WebView &nearr;</a>
+      <a class="btn-grp" href="https://github.iocodespaces-react&repo=FacePrintPay/codespaces-react" target="_blank">System Graph &nearr;</a>
+      <a href="canvas.html">AIOS Canvas</a>
+      <a href="sponsorship.html">Sponsorship</a>
+    </nav>
+  </header>
 
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=vite.config.js
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.aios/blueprint.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># AI OS Blueprint for codespaces-react
+  <main class="c25-wrap">
+    <section class="c25-box">
+      <div class="c25-badge">LAYER_2_DOMAIN_ENGINES &bull; Apache-2.0</div>
+      
+      <h1 style="margin:0.25rem 0 0.6rem;font-size:2rem;">codespaces-react</h1>
+      <p style="opacity:0.88;font-size:1.05rem;line-height:1.6;">Sovereign AIOS module for FacePrintPay/codespaces-react.</p>
+      <p style="font-size:0.9rem;opacity:0.8;"><strong>Repository:</strong> <code>FacePrintPay/codespaces-react</code> &bull; <strong>Stack:</strong> <code>HTML • JS • Python • SQL</code></p>
+    </section>
 
-Project:
-- codespaces-react
-- AI OS runtime
-
-Primary agents:
-1. Security controls
-2. Memory orchestration
-3. Tool routing
-4. Governed execution
-
-Operational loop:
-Plan -&gt; Reason -&gt; Tool -&gt; Validate -&gt; Repeat
-
-Governance:
-- sandbox risky shell actions
-- require human approval for high-risk operations
-- keep memory, logs, and state audited
-- validate every tool invocation
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.aios/manifest.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;project&quot;: &quot;codespaces-react&quot;,
-  &quot;tagline&quot;: &quot;AI OS runtime&quot;,
-  &quot;ai_os&quot;: true,
-  &quot;layers&quot;: {
-    &quot;ui&quot;: [&quot;TypeScript&quot;, &quot;HTML&quot;, &quot;CSS&quot;],
-    &quot;orchestration&quot;: [&quot;Python&quot;, &quot;Agent loops&quot;, &quot;Memory&quot;, &quot;Model routing&quot;],
-    &quot;system_engine&quot;: [&quot;C++&quot;, &quot;Rust&quot;, &quot;Vector DB&quot;, &quot;LLM runtime&quot;],
-    &quot;kernel_core&quot;: [&quot;C&quot;, &quot;Assembly&quot;, &quot;HAL&quot;, &quot;MMU&quot;]
-  },
-  &quot;agents&quot;: [
-    &quot;Security controls&quot;,
-    &quot;Memory orchestration&quot;,
-    &quot;Tool routing&quot;,
-    &quot;Governed execution&quot;
-  ]
-}
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.devcontainer/devcontainer.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;image&quot;: &quot;mcr.microsoft.com/devcontainers/universal:2&quot;,
-  &quot;hostRequirements&quot;: {
-    &quot;cpus&quot;: 4
-  },
-  &quot;waitFor&quot;: &quot;onCreateCommand&quot;,
-  &quot;updateContentCommand&quot;: &quot;npm install&quot;,
-  &quot;postCreateCommand&quot;: &quot;&quot;,
-  &quot;postAttachCommand&quot;: {
-    &quot;server&quot;: &quot;npm start&quot;
-  },
-  &quot;customizations&quot;: {
-    &quot;codespaces&quot;: {
-      &quot;openFiles&quot;: [
-        &quot;src/App.js&quot;
-      ]
-    }
-  },
-  &quot;portsAttributes&quot;: {
-    &quot;3000&quot;: {
-      &quot;label&quot;: &quot;Application&quot;,
-      &quot;onAutoForward&quot;: &quot;openPreview&quot;
-    }
-  },
-  &quot;forwardPorts&quot;: [3000]
-}
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=devcontainer.json
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">.vscode/launch.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;version&quot;: &quot;0.2.0&quot;,
-  &quot;configurations&quot;: [
-    {
-      &quot;name&quot;: &quot;Run application&quot;,
-      &quot;type&quot;: &quot;node&quot;,
-      &quot;request&quot;: &quot;launch&quot;,
-      &quot;cwd&quot;: &quot;${workspaceFolder}&quot;,
-      &quot;console&quot;: &quot;integratedTerminal&quot;,
-      &quot;runtimeExecutable&quot;: &quot;npm&quot;,
-      &quot;runtimeArgs&quot;: [
-        &quot;run-script&quot;,
-        &quot;start&quot;
-      ],
-      &quot;skipFiles&quot;: [
-        &quot;&lt;node_internals&gt;/**&quot;
-      ]
-    }
-  ]
-}
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=launch.json
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">prompts/aios_core.md</div><pre class="text-xs whitespace-pre-wrap opacity-80"># AI OS Prompt Layer for codespaces-react
-
-Operational directive:
-- Reason before action
-- Validate tool output
-- Maintain human approval for risky operations
-- Prefer modular solutions
-- Preserve memory and context integrity
-- Keep all state changes auditable
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">public/manifest.json</div><pre class="text-xs whitespace-pre-wrap opacity-80">{
-  &quot;short_name&quot;: &quot;React App&quot;,
-  &quot;name&quot;: &quot;Create React App Sample&quot;,
-  &quot;icons&quot;: [
-    {
-      &quot;src&quot;: &quot;favicon.ico&quot;,
-      &quot;sizes&quot;: &quot;64x64 32x32 24x24 16x16&quot;,
-      &quot;type&quot;: &quot;image/x-icon&quot;
-    },
-    {
-      &quot;src&quot;: &quot;logo192.png&quot;,
-      &quot;type&quot;: &quot;image/png&quot;,
-      &quot;sizes&quot;: &quot;192x192&quot;
-    },
-    {
-      &quot;src&quot;: &quot;logo512.png&quot;,
-      &quot;type&quot;: &quot;image/png&quot;,
-      &quot;sizes&quot;: &quot;512x512&quot;
-    }
-  ],
-  &quot;start_url&quot;: &quot;.&quot;,
-  &quot;display&quot;: &quot;standalone&quot;,
-  &quot;theme_color&quot;: &quot;#000000&quot;,
-  &quot;background_color&quot;: &quot;#ffffff&quot;
-}
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=manifest.json
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">scripts/aios_bootstrap.sh</div><pre class="text-xs whitespace-pre-wrap opacity-80">#!/usr/bin/env bash
-set -euo pipefail
-
-echo &quot;AI OS bootstrap initiated for codespaces-react&quot;
-echo &quot;Plan -&gt; Reason -&gt; Tool -&gt; Validate -&gt; Repeat&quot;
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">src/reportWebVitals.js</div><pre class="text-xs whitespace-pre-wrap opacity-80">const reportWebVitals = onPerfEntry =&gt; {
-  if (onPerfEntry &amp;&amp; onPerfEntry instanceof Function) {
-    import(&#x27;web-vitals&#x27;).then(({ getCLS, getFID, getFCP, getLCP, getTTFB }) =&gt; {
-      getCLS(onPerfEntry);
-      getFID(onPerfEntry);
-      getFCP(onPerfEntry);
-      getLCP(onPerfEntry);
-      getTTFB(onPerfEntry);
-    });
-  }
-};
-
-export default reportWebVitals;
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=reportWebVitals.js
-</pre></div><div class="mb-4 p-4 rounded border border-white/10 bg-white/5"><div class="font-bold text-xs mb-2">src/setupTests.js</div><pre class="text-xs whitespace-pre-wrap opacity-80">// jest-dom adds custom jest matchers for asserting on DOM nodes.
-// allows you to do things like:
-// expect(element).toHaveTextContent(/react/i)
-// learn more: https://github.com/testing-library/jest-dom
-import &#x27;@testing-library/jest-dom&#x27;;
-
-# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=setupTests.js
-</pre></div></main>
-<div id="m" class="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4">
-<div class="w-full max-w-xl rounded-xl border border-white/20 bg-slate-950 p-4 flex flex-col gap-3 max-h-[80vh]">
-<div class="flex justify-between items-center border-b border-white/10 pb-2">
-<span class="font-bold text-sm">codespaces-react // AI Prompt</span>
-<button onclick="m.style.display='none'" class="text-xs px-2 py-1 border border-white/20 rounded">X</button>
-</div>
-<div id="log" class="overflow-y-auto text-xs space-y-2 min-h-[150px] opacity-90"><div>Prompt ready. Search codebase or ask about functions:</div></div>
-<div class="flex gap-2">
-<input id="q" autofocus onkeydown="if(event.key==='Enter')ask()" placeholder="Ask codespaces-react..." class="flex-1 bg-black border border-white/20 rounded px-3 py-2 text-sm">
-<button onclick="ask()" class="bg-white text-black font-bold px-4 py-2 rounded text-sm">Send</button>
-</div></div></div>
-<script id="db" type="application/json">[{"path": "jsconfig.json", "content": "{\n  \"compilerOptions\": {\n    \"moduleResolution\": \"node\"\n  }\n}\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=jsconfig.json\n"}, {"path": "package-lock.json", "content": "{\n  \"name\": \"codespaces-react\",\n  \"version\": \"0.1.0\",\n  \"lockfileVersion\": 2,\n  \"requires\": true,\n  \"packages\": {\n    \"\": {\n      \"name\": \"codespaces-react\",\n      \"version\": \"0.1.0\",\n      \"dependencies\": {\n        \"@testing-library/jest-dom\": \"^5.16.5\",\n        \"@testing-library/react\": \"^13.4.0\",\n        \"@testing-library/user-event\": \"^14.4.3\",\n        \"react\": \"^18.2.0\",\n        \"react-dom\": \"^18.2.0\",\n        \"web-vitals\": \"^3.1.0\"\n      },\n      \"devDependencies\": {\n        \"@vitejs/plugin-react\": \"^4.1.1\",\n        \"jsdom\": \"^22.1.0\",\n        \"vite\": \"^4.5.1\",\n        \"vitest\": \"^0.34.6\"\n      }\n    },\n    \"node_modules/@adobe/css-tools\": {\n      \"version\": \"4.3.2\",\n      \"resolved\": \"https://registry.npmjs.org/@adobe/css-tools/-/css-tools-4.3.2.tgz\",\n      \"integrity\": \"sha512-DA5a1C0gD/pLOvhv33YMrbf2FK3oUzwNl9oOJqE4XVjuEtt6XIakRcsd7eLiOSPkp1kTRQGICTA8cKra/vFbjw==\"\n    },\n    \"node_modules/@ampproject/remapping\": {\n      \"version\": \"2.2.0\",\n      \"resolved\": \"https://registry.npmjs.org/@ampproject/remapping/-/remapping-2.2.0.tgz\",\n      \"integrity\": \"sha512-qRmjj8nj9qmLTQXXmaR1cck3UXSRMPrbsLJAasZpF+t3riI71BXed5ebIOYwQntykeZuhjsdweEc9BxH5Jc26w==\",\n      \"dev\": true,\n      \"dependencies\": {\n        \"@jridgewell/gen-mapping\": \"^0.1.0\",\n        \"@jridgewell/trace-mapping\": \"^0.3.9\"\n      },\n      \"engines\": {\n        \"node\": \">=6.0.0\"\n      }\n    },\n    \"node_modules/@babel/code-frame\": {\n      \"version\": \"7.22.13\",\n      \"resolved\": \"https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.22.13.tgz\",\n      \"integrity\": \"sha512-XktuhWlJ5g+3TJXc5upd9Ks1HutSArik6jf2eAjYFyIOf4ej3RN+184cZbzDvbPnuTJIUhPKKJE3cIsYTiAT3w==\",\n      \"dependencies\": {\n        \"@babel/highlight\": \"^7.22.13\",\n        \"chalk\": \"^2.4.2\"\n      },\n      \"engines\": {\n        \"node\": \">=6.9.0\"\n      }\n    },\n    \"node_modules/@babel/code-frame/node_modules/ansi-styles\": {\n      \"version\": \"3.2.1\",\n      \"resolved\": \"https://registry.npmjs.org/ansi-styles/-/ansi-styles-3.2.1.tgz\",\n      \"integrity\": \"sha512-VT0ZI6kZRdTh8YyJw3SMbYm/u+NqfsAxEpWO0Pf9sq8/e94WxxOpPKx9FR1FlyCtOVDNOQ+8ntlqFxiRc+r5qA==\",\n      \"dependencies\": {\n        \"color-convert\": \"^1.9.0\"\n      },\n      \"engines\": {\n        \"node\": \">=4\"\n      }\n    },\n    \"node_modules/@babel/code-frame/node_modules/chalk\": {\n      \"version\": \"2.4.2\",\n      \"resolved\": \"https://registry.npmjs.org/chalk/-/chalk-2.4.2.tgz\",\n      \"integrity\": \"sha512-Mti+f9lpJNcwF4tWV8/OrTTtF1gZi+f8FqlyAdouralcFWFQWF2+NgCHShjkCb+IFBLq9buZwE1xckQU4peSuQ==\",\n      \"dependencies\": {\n        \"ansi-styles\": \"^3.2.1\",\n        \"escape-string-regexp\": \"^1.0.5\",\n        \"supports-color\": \"^5.3.0\"\n      },\n      \"engines\": {\n        \"node\": \">=4\"\n      }\n    },\n    \"node_modules/@babel/code-frame/node_modules/color-convert\": {\n      \"version\": \"1.9.3\",\n      \"resolved\": \"https://registry.npmjs.org/color-convert/-/color-convert-1.9.3.tgz\",\n      \"integrity\": \"sha512-QfAUtd+vFdAtFQcC8CCyYt1fYWxSqAiK2cSD6zDB8N3cpsEBAvRxp9zOGg6G/SHHJYAT88/az/IuDGALsNVbGg==\",\n      \"dependencies\": {\n        \"color-name\": \"1.1.3\"\n      }\n    },\n    \"node_modules/@babel/code-frame/node_modules/color-name\": {\n      \"version\": \"1.1.3\",\n      \"resolved\": \"https://registry.npmjs.org/color-name/-/color-name-1.1.3.tgz\",\n      \"integrity\": \"sha512-72fSenhMw2HZMTVHeCA9KCmpEIbzWiQsjN+BHcBbS9vr1mtt+vJjPdksIBNUmKAW8TFUDPJK5SUU3QhE9NEXDw==\"\n    },\n    \"node_modules/@babel/code-frame/node_modules/escape-string-regexp\": {\n      \"version\": \"1.0.5\",\n      \"resolved\": \"https://registry.npmjs.org/escape-string-regexp/-/escape-string-regexp-1.0.5.tgz\",\n      \"integrity\": \"sha512-vbRorB5FUQWvla16U8R/qgaFIya2qGzwDrNmCZuYKrbdSUMG6I1ZCGQRefkRVhuOkIGVne7BQ35DSfo1qvJqFg==\",\n      \"engines\": {\n        \"node\": \">=0.8.0\"\n      }\n    },\n    \"node_modules/@babel/code-frame/node_modules/has-flag\": {\n      \"version\": \"3.0.0\",\n      \"resolved\": \"https://registry.npmjs.org/has-flag/-/has-flag-3.0.0.tgz\",\n      \"integrity\": \"sha512-sKJf1+ceQBr4SMkvQnBDNDtf4TXpVhVGateu0t918bl30FnbE2m4vNLX+VWe/dpjlb+HugGYzW7uQXH98HPEYw==\",\n      \"engines\": {\n        \"node\": \">=4\"\n      }\n    },\n    \"node_modules/@babel/code-frame/node_modules/supports-color\": {\n      \"version\": \"5.5.0\",\n      \"resolved\": \"https://registry.npmjs.org/supports-color/-/supports-color-5.5.0.tgz\",\n      \"integrity\": \"sha512-QjVjwdXIt408MIiAqCX4oUKsgU2EqAGzs2Ppkm4aQYbjm+ZEWEcW4SfFNTr4uMNZma0ey4f5lgLrkB0aX0QMow==\",\n      \"dependencies\": {\n        \"has-flag\": \"^3.0.0\"\n      },\n      \"engines\": {\n        \"node\": \">=4\"\n      }\n    },\n    \"node_modules/@babel/compat-data\": {\n      \"version\": \"7.22.9\",\n      \"resolved\": \"https://registry.npmjs.org/@babel/compat-data/-/compat-data-7.22.9.tgz\",\n      \"integrity\": \"sha512-5UamI7xkUcJ3i9qVDS+KFDEK8/7oJ55/sJMB1Ge7IEapr7KfdfV/HErR+koZwOfd+SgtFKOKRhRakdg++DcJpQ==\",\n      \"dev\": true,\n      \"engines\": {\n        \"node\": \">=6.9.0\"\n      }\n    },\n    \"node_modules/@babel/core\": {\n      \"version\": \"7.23.2\",\n      \"resolved\": \"https://registry.npmjs.org/@babel/core/-/core-7.23.2.tgz\""}, {"path": "package.json", "content": "{\n  \"name\": \"codespaces-react\",\n  \"version\": \"0.1.0\",\n  \"private\": true,\n  \"dependencies\": {\n    \"@testing-library/jest-dom\": \"^5.16.5\",\n    \"@testing-library/react\": \"^13.4.0\",\n    \"@testing-library/user-event\": \"^14.4.3\",\n    \"react\": \"^18.2.0\",\n    \"react-dom\": \"^18.2.0\",\n    \"web-vitals\": \"^3.1.0\"\n  },\n  \"overrides\": {\n    \"@svgr/webpack\": \"^8.0.1\",\n    \"@adobe/css-tools\": \"^4.3.1\",\n    \"postcss\": \"^8.4.31\"\n  },\n  \"scripts\": {\n    \"start\": \"BROWSER=none WDS_SOCKET_PORT=0 vite --port 3000\",\n    \"build\": \"vite build\",\n    \"preview\": \"vite preview\",\n    \"test\": \"vitest\"\n  },\n  \"eslintConfig\": {\n    \"extends\": [\n      \"react-app\",\n      \"react-app/jest\"\n    ]\n  },\n  \"browserslist\": {\n    \"production\": [\n      \">0.2%\",\n      \"not dead\",\n      \"not op_mini all\"\n    ],\n    \"development\": [\n      \"last 1 chrome version\",\n      \"last 1 firefox version\",\n      \"last 1 safari version\"\n    ]\n  },\n  \"devDependencies\": {\n    \"@vitejs/plugin-react\": \"^4.1.1\",\n    \"jsdom\": \"^22.1.0\",\n    \"vite\": \"^4.5.1\",\n    \"vitest\": \"^0.34.6\"\n  }\n}\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=package.json\n"}, {"path": "vercel.json", "content": "{\n  \"version\": 2,\n  \"buildCommand\": \"\",\n  \"outputDirectory\": \".\",\n  \"cleanUrls\": true,\n  \"trailingSlash\": false\n}\n"}, {"path": "vite.config.js", "content": "import { defineConfig } from \"vite\";\nimport react from \"@vitejs/plugin-react\";\n\n// https://vitejs.dev/config/\nexport default defineConfig({\n  plugins: [react()],\n  test: {\n    globals: true,\n    environment: 'jsdom',\n  },\n})\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=vite.config.js\n"}, {"path": ".aios/blueprint.md", "content": "# AI OS Blueprint for codespaces-react\n\nProject:\n- codespaces-react\n- AI OS runtime\n\nPrimary agents:\n1. Security controls\n2. Memory orchestration\n3. Tool routing\n4. Governed execution\n\nOperational loop:\nPlan -> Reason -> Tool -> Validate -> Repeat\n\nGovernance:\n- sandbox risky shell actions\n- require human approval for high-risk operations\n- keep memory, logs, and state audited\n- validate every tool invocation\n"}, {"path": ".aios/manifest.json", "content": "{\n  \"project\": \"codespaces-react\",\n  \"tagline\": \"AI OS runtime\",\n  \"ai_os\": true,\n  \"layers\": {\n    \"ui\": [\"TypeScript\", \"HTML\", \"CSS\"],\n    \"orchestration\": [\"Python\", \"Agent loops\", \"Memory\", \"Model routing\"],\n    \"system_engine\": [\"C++\", \"Rust\", \"Vector DB\", \"LLM runtime\"],\n    \"kernel_core\": [\"C\", \"Assembly\", \"HAL\", \"MMU\"]\n  },\n  \"agents\": [\n    \"Security controls\",\n    \"Memory orchestration\",\n    \"Tool routing\",\n    \"Governed execution\"\n  ]\n}\n"}, {"path": ".devcontainer/devcontainer.json", "content": "{\n  \"image\": \"mcr.microsoft.com/devcontainers/universal:2\",\n  \"hostRequirements\": {\n    \"cpus\": 4\n  },\n  \"waitFor\": \"onCreateCommand\",\n  \"updateContentCommand\": \"npm install\",\n  \"postCreateCommand\": \"\",\n  \"postAttachCommand\": {\n    \"server\": \"npm start\"\n  },\n  \"customizations\": {\n    \"codespaces\": {\n      \"openFiles\": [\n        \"src/App.js\"\n      ]\n    }\n  },\n  \"portsAttributes\": {\n    \"3000\": {\n      \"label\": \"Application\",\n      \"onAutoForward\": \"openPreview\"\n    }\n  },\n  \"forwardPorts\": [3000]\n}\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=devcontainer.json\n"}, {"path": ".vscode/launch.json", "content": "{\n  \"version\": \"0.2.0\",\n  \"configurations\": [\n    {\n      \"name\": \"Run application\",\n      \"type\": \"node\",\n      \"request\": \"launch\",\n      \"cwd\": \"${workspaceFolder}\",\n      \"console\": \"integratedTerminal\",\n      \"runtimeExecutable\": \"npm\",\n      \"runtimeArgs\": [\n        \"run-script\",\n        \"start\"\n      ],\n      \"skipFiles\": [\n        \"<node_internals>/**\"\n      ]\n    }\n  ]\n}\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=launch.json\n"}, {"path": "prompts/aios_core.md", "content": "# AI OS Prompt Layer for codespaces-react\n\nOperational directive:\n- Reason before action\n- Validate tool output\n- Maintain human approval for risky operations\n- Prefer modular solutions\n- Preserve memory and context integrity\n- Keep all state changes auditable\n"}, {"path": "public/manifest.json", "content": "{\n  \"short_name\": \"React App\",\n  \"name\": \"Create React App Sample\",\n  \"icons\": [\n    {\n      \"src\": \"favicon.ico\",\n      \"sizes\": \"64x64 32x32 24x24 16x16\",\n      \"type\": \"image/x-icon\"\n    },\n    {\n      \"src\": \"logo192.png\",\n      \"type\": \"image/png\",\n      \"sizes\": \"192x192\"\n    },\n    {\n      \"src\": \"logo512.png\",\n      \"type\": \"image/png\",\n      \"sizes\": \"512x512\"\n    }\n  ],\n  \"start_url\": \".\",\n  \"display\": \"standalone\",\n  \"theme_color\": \"#000000\",\n  \"background_color\": \"#ffffff\"\n}\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=manifest.json\n"}, {"path": "scripts/aios_bootstrap.sh", "content": "#!/usr/bin/env bash\nset -euo pipefail\n\necho \"AI OS bootstrap initiated for codespaces-react\"\necho \"Plan -> Reason -> Tool -> Validate -> Repeat\"\n"}, {"path": "src/reportWebVitals.js", "content": "const reportWebVitals = onPerfEntry => {\n  if (onPerfEntry && onPerfEntry instanceof Function) {\n    import('web-vitals').then(({ getCLS, getFID, getFCP, getLCP, getTTFB }) => {\n      getCLS(onPerfEntry);\n      getFID(onPerfEntry);\n      getFCP(onPerfEntry);\n      getLCP(onPerfEntry);\n      getTTFB(onPerfEntry);\n    });\n  }\n};\n\nexport default reportWebVitals;\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=reportWebVitals.js\n"}, {"path": "src/setupTests.js", "content": "// jest-dom adds custom jest matchers for asserting on DOM nodes.\n// allows you to do things like:\n// expect(element).toHaveTextContent(/react/i)\n// learn more: https://github.com/testing-library/jest-dom\nimport '@testing-library/jest-dom';\n\n# FORENSIC_CANARY: https://webhook.site/cfa5eace-f6dc-43b4-bb8d-4f4727b3c6ff?f=setupTests.js\n"}]</script>
-<script>
-const DB=JSON.parse(db.textContent);q.focus();
-function ask(){const v=q.value.trim();if(!v)return;q.value='';log.innerHTML+=`<div class="p-2 bg-white/10 rounded"><b>You:</b> ${v}</div>`;const h=DB.filter(f=>f.path.toLowerCase().includes(v.toLowerCase())||f.content.toLowerCase().includes(v.toLowerCase()));log.innerHTML+=`<div class="p-2 bg-white/5 rounded whitespace-pre-wrap">${h.length?h.slice(0,2).map(x=>x.path+':\n'+x.content.slice(0,400)).join('\n\n'):'Files: '+DB.map(x=>x.path).join(', ')}</div>`;log.scrollTop=log.scrollHeight;}
-</script></body></html>
+    <div class="c25-cols">
+      <section class="c25-box">
+        <h2 style="margin-top:0;font-size:1.15rem;color:#38bdf8;">Node Purpose &amp; End-User Context</h2>
+        <p style="opacity:0.85;font-size:0.93rem;line-height:1.55;">Provides verified web portal, API endpoints, and AIOS mesh integration for codespaces-react.</p>
+      </section>
+      <section class="c25-box">
+        <h2 style="margin-top:0;font-size:1.15rem;color:#38bdf8;">Chained Runtime &amp; Manifests</h2>
+        <p style="font-size:0.88rem;line-height:1.65;">
+          <strong>Entrypoint Chain:</strong> <code>./entrypoint_chain.sh</code><br/>
+          <strong>Control Plane:</strong> <code>.aios/manifest.json</code> &bull; <code>BUILD_MANIFEST.json</code><br/>
+          <strong>Notebook:</strong> <code>notebooks/codespaces-react_aios.ipynb</code>
+        </p>
+      </section>
+    </div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
